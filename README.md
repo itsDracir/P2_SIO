@@ -7,8 +7,7 @@ Predicción de las 40.000 valoraciones ocultas de restaurantes con **k-NN por í
 
 - `filtrado_colaborativo_knn.ipynb`: código completo (carga, validación, métodos, predicción final y comprobación).
 - `resultats.csv`: predicciones finales (mismo formato que `template.csv`).
-- `informe.pdf`: informe de la práctica.
-- `ConjuntDades_P2/`: ficheros oficiales del enunciado (sin modificar).
+- `InformeP2.pdf`: informe de la práctica.- `ConjuntDades_P2/`: ficheros oficiales del enunciado (sin modificar).
 - `predicciones/validacion_knn.csv`: predicciones sobre nuestra validación propia.
 
 ## Cómo ejecutarlo
